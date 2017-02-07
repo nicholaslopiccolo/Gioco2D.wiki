@@ -1,0 +1,4 @@
+Welcome to the Gioco2D wiki!
+
+Siete un alunno della classe 4B Informatica della scuola superiore di secondo grado Fermo Corni di Modena e
+durante una verifica di matematica suona una campanella che segnala l'attivo di una bomba nucleare che distruggera tutti e siete il primo della fila cerca di scappare ma la malefica Terry (la prof di matematica), chiude la porta e spara ed uccide uno studente accanto a voi, con un laser sparato dal suo gesso itek di ultima generazione, dicendo a tutti di stare in silenzio e di non uscire dall'aula, tutti i compagni combattono insieme per uccidere la tremenda professoressa ma alla fine lei ha la meglio e gli unici sopravvissuti siete voi e Max il bidello accorso in vostro aiuto...To Be Continued...
